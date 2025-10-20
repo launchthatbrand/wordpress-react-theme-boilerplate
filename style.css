@@ -1,0 +1,20 @@
+/*
+Theme Name: Theme Boilerplate
+Theme URI: https://example.com
+Author: Your Name
+Author URI: https://example.com
+Description: Modern WordPress theme with Vite, React, TypeScript, and Tailwind CSS
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.0
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: theme-boilerplate
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+This theme, like WordPress, is licensed under the MIT.
+*/
+
+/* This file is intentionally minimal - all styles are handled by Tailwind CSS via Vite */
+

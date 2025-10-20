@@ -1,0 +1,27 @@
+{
+  "name": "theme-boilerplate/theme",
+  "description": "Modern WordPress theme boilerplate with Vite, React, and Tailwind CSS",
+  "type": "wordpress-theme",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "ThemeBoilerplate\\": "includes/"
+    },
+    "files": [
+      "libs/Assets.php"
+    ]
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "require-dev": {
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
+    "wp-coding-standards/wpcs": "^3.0",
+    "phpcompatibility/phpcompatibility-wp": "^2.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    }
+  }
+}

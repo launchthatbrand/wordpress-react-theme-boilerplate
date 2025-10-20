@@ -1,0 +1,9 @@
+# Ignore build outputs
+/assets/
+/vendor/
+/node_modules/
+
+# Ignore WordPress core
+/wp-admin/
+/wp-includes/
+
